@@ -10,3 +10,5 @@
                               
 ```
 An open-source, all-in-one social platform that emphasizes anonymity, privacy, and security.
+
+但是显然这个东西还在开发状态,这意味着您没有任何必要查看该仓库
