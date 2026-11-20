@@ -10,6 +10,9 @@
                               
 ```
 
+你暂时没有任何必要理会这个东西
+
+
 > Morey has always prioritized user privacy, anonymity, and security. This means that server-side registration requires PoW rather than any information that could involve personal details, such as email addresses, passport/ID numbers, or even usernames and passwords.
 
 > Morey's login process places the same emphasis on privacy and security. After registering, you will receive a UUID and a TOTP-Key. Interestingly, as a user, you don't need to worry about this, because logging in is the client's responsibility. From the user's perspective, you only need to select a server and select an account to join the server and log in correctly.
