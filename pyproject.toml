@@ -1,0 +1,27 @@
+[project]
+name = "morey"
+version = "0.1.0"
+description = "An open-source, all-in-one social platform that emphasizes anonymity, privacy, and security."
+readme = "README.md"
+authors = [
+    { name = "VovaLU", email = "vova1525@foxmail.com" }
+]
+requires-python = ">=3.12.7"
+dependencies = [
+    "aiofiles>=25.1.0",
+    "cryptography>=50.0.2",
+    "loguru>=0.8.0",
+    "msgpack>=1.2.4",
+    "picows>=2.3.1",
+    "tomlkit>=0.15.2",
+    "uvloop>=0.23.0",
+    "xxhash>=4.1.0",
+    "zstandard>=0.25.0",
+]
+
+[project.scripts]
+morey = "morey.main:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
