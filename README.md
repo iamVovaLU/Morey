@@ -1,4 +1,4 @@
-![morey_cute_img](assets/morey_img_cute.png)
+![morey_cute_img](assets/morey_img_cute.png) <!-- 别误会这真是我瞎画的 -->
 <!-- ```
  ___  ___
 |   \/   |
