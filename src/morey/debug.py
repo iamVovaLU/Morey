@@ -1,3 +1,7 @@
+"""
+morey.debug | 一些测试比如测试性能的工具
+"""
+
 import functools
 from typing import Any
 import time

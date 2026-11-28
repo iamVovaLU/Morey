@@ -7,7 +7,10 @@ morey.con | 上下文
 from pathlib import Path
 
 class Paths:
+    # ----------文件----------
     config: Path = Path(__file__).resolve().parent / Path("config.toml")
+    # ----------文件夹----------
+    default: Path = Path(__file__).resolve().parent / "default"
 
 if __name__ == "__main__":
     print(Paths.config)

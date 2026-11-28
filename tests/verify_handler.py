@@ -9,7 +9,7 @@ import asyncio
 from picows import WSFrame, WSListener, WSMsgType, WSTransport, ws_connect
 from picows.websockets import connect, serve
 
-from morey.websocket.server import handler
+from morey.websocket.core import handler
 
 PORT = 8798
 

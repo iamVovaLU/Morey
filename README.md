@@ -12,3 +12,10 @@
 An open-source, all-in-one social platform that emphasizes anonymity, privacy, and security.
 
 但是显然这个东西还在开发状态,这意味着您没有任何必要查看该仓库
+
+## 许可证
+
+本项目以 [GNU Affero General Public License v3.0 或更新版本](LICENSE) (AGPL-3.0-or-later) 授权发布。
+
+这意味着您可以自由使用、修改和分发本项目,但**如果您把它作为网络服务提供给他人使用,
+必须同样以 AGPLv3 开放完整的源代码**。

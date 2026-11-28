@@ -1,5 +1,12 @@
+"""
+morey.errors | 自定义错误类
+"""
+
 class MoreyError(Exception):
     """Morey(这个项目)所有的自定义报错的基类"""
+
+class UnknownError(MoreyError):
+    """不合理的错误,意料之外"""
 
 # ---- Client
 class ClientError(MoreyError):
