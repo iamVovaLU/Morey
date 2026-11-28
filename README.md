@@ -1,4 +1,5 @@
-```
+![morey_cute_img](assets/morey_img_cute.png)
+<!-- ```
  ___  ___
 |   \/   |
 |  .  .  |  ___   _ __   ___  _   _
@@ -8,7 +9,7 @@
                                __/ |
                               |___/
                               
-```
+``` -->
 An open-source, all-in-one social platform that emphasizes anonymity, privacy, and security.
 
 但是显然这个东西还在开发状态,这意味着您没有任何必要查看该仓库
