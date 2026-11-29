@@ -8,6 +8,9 @@ class MoreyError(Exception):
 class UnknownError(MoreyError):
     """不合理的错误,意料之外"""
 
+class ConfigError(MoreyError):
+    """不合理的配置项"""
+
 # ---- Client
 class ClientError(MoreyError):
     """因客户端(的行为)产生的报错"""

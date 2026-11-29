@@ -72,4 +72,4 @@ if __name__ == "__main__":
     key = generate_key()
     code = generate_totp_code(key)
     print(key,code,code==generate_totp_code(key))
-    # DeepSeek NB
+    # ILoveDeepSeek~

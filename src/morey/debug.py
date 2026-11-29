@@ -17,21 +17,6 @@ def time_consuming(func:Any) -> Any:
         time_a = time.perf_counter()
         result = func(*args, **kwargs)
         time_b = time.perf_counter()
-        # print(f"time_consuming[{func.__name__}]: {round((time_b-time_a)*1000,5)}ms | result:{result}")
-        # print(
-        #     "\n"
-        #     + (c("[TEST]") | BLUE)
-        #     + " "
-        #     + (c("time_consuming") | RED)
-        #     + "[ "
-        #     + (c(func.__name__) | CYAN)
-        #     + " ]"
-        #     + "\n   - "
-        #     + (c(f"{round((time_b-time_a)*1000,5)}ms") | GREEN)
-        #     + " | "
-        #     + (c("result:") | DIM)
-        #     + (c(f"{result}") | DIM | BLUE)
-        # )
         logger.opt(colors=True).info(
             (
                 "<blue>[TEST]</blue> <red>time_consuming</red>[ <cyan>{}</cyan> ]\n"

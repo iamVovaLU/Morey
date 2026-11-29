@@ -9,7 +9,7 @@ import tomlkit
 from loguru import logger
 #
 from morey.con import Paths
-
+from morey.errors import ConfigError
 
 class Config:
     """
@@ -26,9 +26,16 @@ def load():
         try:
             with open(Paths.config,"r",encoding='utf-8') as f:
                 doc: TOMLDocument = tomlkit.load(f)
-            Config.Server.host = doc["server"]["host"]
-            Config.Server.port = doc["server"]["port"]
+            # ---------------------------
 
+            Config.Server.host = doc["server"]["host"]
+            #
+            if 0 < doc["server"]["port"] <=65535:
+                Config.Server.port = doc["server"]["port"]
+            else:
+                raise ConfigError("The port must be between 0 and 65535...:/")
+            
+            # ---------------------------
             logger.opt(colors=True).info(
                 "<green>[✔]</green> Config read successfully"
             )
