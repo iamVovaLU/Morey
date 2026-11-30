@@ -10,7 +10,6 @@ import importlib.util
 from pathlib import Path
 
 from morey.con import Paths
-from morey.plugin.events import (BaseEvent)
 # 插件与模块注册表
 _plugins: dict[str, Callable[..., Any]] = {}
 _modules: list[Any] = []
@@ -18,7 +17,6 @@ _modules: list[Any] = []
 F = TypeVar("F", bound=Callable[..., Any])
 
 def register(
-    event:BaseEvent,
     name: str | None = None
     ) -> Callable[[F], F]:
     """注册插件"""
