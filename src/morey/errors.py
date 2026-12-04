@@ -18,8 +18,7 @@ class ClientError(MoreyError):
 class FormatError(ClientError):
     """
     格式错误
-    如客户端发送了字符串但不是可解析的JSON文本
-    (服务器强制要求所有字符串都得是可被解析的JSON文本)
+    如客户端试图发送文本或不可解析的MSGPACK二进制数据
     """
 
 class TimeoutError(ClientError):
