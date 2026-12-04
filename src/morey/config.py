@@ -25,7 +25,8 @@ def load():
     for _ in range(3):
         try:
             with open(Paths.config,"r",encoding='utf-8') as f:
-                doc: TOMLDocument = tomlkit.load(f)
+                # doc: TOMLDocument = tomlkit.load(f)
+                doc: TOMLDocument = tomlkit.loads(f.read()) # 防止编码问题(事实上我不知道这有何区别)
             # ---------------------------
 
             Config.Server.host = doc["server"]["host"]
