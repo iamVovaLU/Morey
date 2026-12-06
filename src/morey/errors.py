@@ -6,7 +6,10 @@ class MoreyError(Exception):
     """Morey(这个项目)所有的自定义报错的基类"""
 
 class UnknownError(MoreyError):
-    """不合理的错误,意料之外"""
+    """
+    不合理的错误,意料之外
+    该报错的用途为汇报本不该出现的错误以及定位位置
+    """
 
 class ConfigError(MoreyError):
     """不合理的配置项"""
@@ -23,10 +26,9 @@ class FormatError(ClientError):
 
 class TimeoutError(ClientError):
     """
-    超时 | 原: ArrogantClientError
-
-    蔑视与拒绝在规定时间内向服务器发送如 登录注册 ... 信息
-    总之...不登就滚
+    超时
+    不在规定时间内向服务器发送如 登录注册 ... 信息
+    或者一些其他的
     """
 
 class IdentityError(ClientError):
@@ -40,12 +42,13 @@ class TOTPCodeError(IdentityError):
     """
 class UserIDError(IdentityError):
     """
-    不存在的UserUUID | 查无此人 :/
+    不存在的UserUUID
+    查无此人 :/
     """
 
 class MaliciousClientError(ClientError):
     """
-    恶意客户端 | 原: AssholeClientError
+    恶意客户端
 
     包括不限于
         - 非人般的速度
